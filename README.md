@@ -1,5 +1,7 @@
 # copyleft-next #
 
+:rotating_light: **Update 2026-12-19: This GitHub repository is now archived. The canonical public repository for copyleft-next continues to be at https://git.copyleft.org/copyleft-next/copyleft-next.git**
+
 :rotating_light: **Update 2025-07-05: This is no longer the canonical public git repository for copyleft-next. That is now at https://git.copyleft.org/copyleft-next/copyleft-next.git** 
 
 copyleft-next is a new, post-post-modern, non-weak copyleft license
